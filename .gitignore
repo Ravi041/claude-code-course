@@ -1,0 +1,13 @@
+# This repo holds the written course only. Keep video and render output out.
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+out/
+stills/
+node_modules/
+.DS_Store
+CLAUDE.local.md
+.claude/settings.local.json
